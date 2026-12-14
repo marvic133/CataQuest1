@@ -1,0 +1,18 @@
+[
+  {
+    "_help": "Copy this block into data/spots.json (delete this _help line). Photos and reference are paths from the project root. Leave null / [] until you have them.",
+    "id": "example-spot",
+    "name": "EXAMPLE Spot Name",
+    "municipality": "Virac",
+    "lat": 13.0,
+    "lng": 124.0,
+    "category": "Beach",
+    "description": "Short description.",
+    "budget": "₱500 – ₱800",
+    "budgetMin": 500,
+    "budgetMax": 800,
+    "photos": ["data/photos/example-spot/1.jpg", "data/photos/example-spot/2.jpg", "data/photos/example-spot/3.jpg", "data/photos/example-spot/4.jpg", "data/photos/example-spot/5.jpg"],
+    "referencePhoto": "data/photos/example-spot/reference.jpg",
+    "hint": "Optional hint for the capture challenge."
+  }
+]

@@ -1,0 +1,3 @@
+[
+{"id":"test-virac-airport","name":"Virac Airport (TEST)","municipality":"Virac","lat":13.57639,"lng":124.20556,"category":"Airport","description":"TEST SPOT for trying the capture challenge. It is not part of the final app.","budget":"Test only","budgetMin":0,"budgetMax":0,"photos":[],"referencePhoto":"data/photos/test-virac-airport/reference.jpg","hint":"Test: take a photo of a white game controller (like the reference).","test":true}
+]

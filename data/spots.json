@@ -1,0 +1,617 @@
+[
+  {
+    "id": "binurong-point",
+    "name": "Binurong Point",
+    "municipality": "Baras",
+    "lat": 13.6688,
+    "lng": 124.4145,
+    "category": "Cliffs & Viewpoint",
+    "description": "Dramatic grassy sea cliffs and volcanic rock formations overlooking the Pacific Ocean, famous for sunrise views.",
+    "budget": "₱750 – ₱900",
+    "budgetMin": 750,
+    "budgetMax": 900,
+    "photos": [
+      "data/photos/binurong-point/binurongpoint15png-1-600x600.png",
+      "data/photos/binurong-point/img_2518.jpg",
+      "data/photos/binurong-point/binurong.jpg",
+      "data/photos/binurong-point/binurong.png",
+      "data/photos/binurong-point/binurong.webp"
+    ],
+    "referencePhoto": "data/photos/binurong-point/reference.png",
+    "hint": "Take a photo matching the reference near Binurong Point."
+  },
+  {
+    "id": "balacay-point",
+    "name": "Balacay Point",
+    "municipality": "Baras",
+    "lat": 13.7053,
+    "lng": 124.3952,
+    "category": "Cliffs & Viewpoint",
+    "description": "Breezy coastal headland in Brgy. Benticayan offering sweeping views of Puraran Bay and the Pacific.",
+    "budget": "₱600 – ₱800",
+    "budgetMin": 600,
+    "budgetMax": 800,
+    "photos": [
+      "data/photos/balacay-point/balacay_(1).jpg",
+      "data/photos/balacay-point/balacay_(2).jpg",
+      "data/photos/balacay-point/balacay_(3).jpg",
+      "data/photos/balacay-point/balacay_(4).jpg",
+      "data/photos/balacay-point/balacay_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/balacay-point/reference.jpg",
+    "hint": "Take a photo matching the reference near Balacay Point."
+  },
+  {
+    "id": "cagnipa-rolling-hills",
+    "name": "Cagnipa Rolling Hills",
+    "municipality": "Pandan",
+    "lat": 14.059,
+    "lng": 124.1292,
+    "category": "Cliffs & Viewpoint",
+    "description": "Sweeping green coastal hills in northern Catanduanes overlooking hidden white-sand coves and blue waters.",
+    "budget": "₱1,100 – ₱1,400",
+    "budgetMin": 1100,
+    "budgetMax": 1400,
+    "photos": [
+      "data/photos/cagnipa-rolling-hills/487744822_1025271632998351_749930903783278495_n-1.jpg",
+      "data/photos/cagnipa-rolling-hills/489926409_1025271836331664_7854629725569807940_n.jpg",
+      "data/photos/cagnipa-rolling-hills/490295401_1025271782998336_4347382419157109046_n.jpg",
+      "data/photos/cagnipa-rolling-hills/cagnipa.jpg",
+      "data/photos/cagnipa-rolling-hills/cagnipa.png"
+    ],
+    "referencePhoto": "data/photos/cagnipa-rolling-hills/reference.png",
+    "hint": "Take a photo matching the reference near Cagnipa Rolling Hills."
+  },
+  {
+    "id": "hiyop-highlands",
+    "name": "Hiyop Highlands",
+    "municipality": "Pandan",
+    "lat": 14.0688,
+    "lng": 124.1948,
+    "category": "Cliffs & Viewpoint",
+    "description": "Elevated mountain-to-sea viewpoint offering panoramic vistas of Pandan town, rugged mountains, and the Pacific Ocean.",
+    "budget": "₱1,100 – ₱1,400",
+    "budgetMin": 1100,
+    "budgetMax": 1400,
+    "photos": [
+      "data/photos/hiyop-highlands/146093813_3600797216703714_3174173622977821972_n.jpg",
+      "data/photos/hiyop-highlands/hiyop.jpg",
+      "data/photos/hiyop-highlands/hiyop.png",
+      "data/photos/hiyop-highlands/unnamed-4.jpg"
+    ],
+    "referencePhoto": "data/photos/hiyop-highlands/reference.jpg",
+    "hint": "Take a photo matching the reference near Hiyop Highlands."
+  },
+  {
+    "id": "palestina-rolling-hills",
+    "name": "Palestina Rolling Hills",
+    "municipality": "Bagamanoc",
+    "lat": 13.9795,
+    "lng": 124.3276,
+    "category": "Cliffs & Viewpoint",
+    "description": "360-degree grassy rolling hills located on Panay Island (Brgy. Suchan) flanked by Tabing and Palestina beaches.",
+    "budget": "₱1,200 – ₱1,500",
+    "budgetMin": 1200,
+    "budgetMax": 1500,
+    "photos": [
+      "data/photos/palestina-rolling-hills/palestina_(1).png",
+      "data/photos/palestina-rolling-hills/palestina_(2).png",
+      "data/photos/palestina-rolling-hills/palestina_(3).png",
+      "data/photos/palestina-rolling-hills/palestina_(4).png",
+      "data/photos/palestina-rolling-hills/palestina_(5).png"
+    ],
+    "referencePhoto": "data/photos/palestina-rolling-hills/reference.png",
+    "hint": "Take a photo matching the reference near Palestina Rolling Hills."
+  },
+  {
+    "id": "puraran-beach",
+    "name": "Puraran Beach",
+    "municipality": "Baras",
+    "lat": 13.6917,
+    "lng": 124.3988,
+    "category": "Beach",
+    "description": "World-famous surfing cove known for the barreling \"Majestic\" wave, cream sand, and laid-back surf resorts.",
+    "budget": "₱650 – ₱850",
+    "budgetMin": 650,
+    "budgetMax": 850,
+    "photos": [
+      "data/photos/puraran-beach/puraran_(1).jpg",
+      "data/photos/puraran-beach/puraran_(2).jpg",
+      "data/photos/puraran-beach/puraran_(3).jpg",
+      "data/photos/puraran-beach/puraran_(4).jpg",
+      "data/photos/puraran-beach/puraran_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/puraran-beach/reference.jpg",
+    "hint": "Take a photo matching the reference near Puraran Beach."
+  },
+  {
+    "id": "mamangal-beach",
+    "name": "Mamangal Beach",
+    "municipality": "Virac",
+    "lat": 13.5548,
+    "lng": 124.1492,
+    "category": "Beach",
+    "description": "Quiet, shallow cream-sand beach near Virac town proper with calm waters ideal for swimming and sunset views.",
+    "budget": "₱400 – ₱550",
+    "budgetMin": 400,
+    "budgetMax": 550,
+    "photos": [
+      "data/photos/mamangal-beach/612429958_884872523895473_5877510985047968646_n.jpg",
+      "data/photos/mamangal-beach/sunset_at_mamangal_beach,_virac,_catanduanes.jpg",
+      "data/photos/mamangal-beach/beachfront.jpg",
+      "data/photos/mamangal-beach/mamangal.jpg",
+      "data/photos/mamangal-beach/mamangal.webp"
+    ],
+    "referencePhoto": "data/photos/mamangal-beach/reference.webp",
+    "hint": "Take a photo matching the reference near Mamangal Beach."
+  },
+  {
+    "id": "batag-beach",
+    "name": "Batag Beach",
+    "municipality": "Virac",
+    "lat": 13.5402,
+    "lng": 124.1644,
+    "category": "Beach",
+    "description": "Picturesque white-sand beach backed by lush green hills, featuring clear azure water and coastal rock formations.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/batag-beach/batagbeach10-1-600x600.png",
+      "data/photos/batag-beach/batagbeach9-1-600x600.png",
+      "data/photos/batag-beach/batag.jpg",
+      "data/photos/batag-beach/batag.png"
+    ],
+    "referencePhoto": "data/photos/batag-beach/reference.png",
+    "hint": "Take a photo matching the reference near Batag Beach."
+  },
+  {
+    "id": "twin-rock",
+    "name": "Twin Rock",
+    "municipality": "Virac",
+    "lat": 13.5228,
+    "lng": 124.2122,
+    "category": "Beach",
+    "description": "Cream-sand cove named after two prominent offshore limestone rock formations, with resort amenities and pools.",
+    "budget": "₱500 – ₱700",
+    "budgetMin": 500,
+    "budgetMax": 700,
+    "photos": [
+      "data/photos/twin-rock/480798649_1177130190433835_6169751476714234897_n.jpg",
+      "data/photos/twin-rock/481452831_1177130197100501_4729648514023341840_n.jpg",
+      "data/photos/twin-rock/481973055_1177130143767173_6448885095202526823_n.jpg",
+      "data/photos/twin-rock/twin.jpg",
+      "data/photos/twin-rock/twin.webp"
+    ],
+    "referencePhoto": "data/photos/twin-rock/reference.webp",
+    "hint": "Take a photo matching the reference near Twin Rock."
+  },
+  {
+    "id": "talisoy-beach",
+    "name": "Talisoy Beach",
+    "municipality": "Virac",
+    "lat": 13.5228,
+    "lng": 124.2,
+    "category": "Beach",
+    "description": "Small, well-kept cove famous for a cliffside rock formation resembling the face of Jesus.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/talisoy-beach/talisoy_beach_virac_catanduanes_2.webp",
+      "data/photos/talisoy-beach/talisoy_beach_virac_catanduanes.webp",
+      "data/photos/talisoy-beach/talisoy.png",
+      "data/photos/talisoy-beach/talisoy.webp"
+    ],
+    "referencePhoto": "data/photos/talisoy-beach/reference.png",
+    "hint": "Take a photo matching the reference near Talisoy Beach."
+  },
+  {
+    "id": "marilima-beach",
+    "name": "Marilima Beach",
+    "municipality": "Virac",
+    "lat": 13.5385,
+    "lng": 124.1365,
+    "category": "Beach",
+    "description": "Long stretch of white sand in western Virac offering clear views of Mayon and Bulusan volcanoes across the sea on clear days.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/marilima-beach/493099226_1220125400120723_5543647077696925461_n.jpg",
+      "data/photos/marilima-beach/494188318_1226161552850441_2766432668304924904_n.jpg",
+      "data/photos/marilima-beach/704702986_1565256052274321_3172976758386626100_n.jpg",
+      "data/photos/marilima-beach/marilima.jpg",
+      "data/photos/marilima-beach/marilima.png"
+    ],
+    "referencePhoto": "data/photos/marilima-beach/reference.jpg",
+    "hint": "Take a photo matching the reference near Marilima Beach."
+  },
+  {
+    "id": "balite-beach",
+    "name": "Balite Beach",
+    "municipality": "Virac",
+    "lat": 13.531,
+    "lng": 124.185,
+    "category": "Beach",
+    "description": "Shady, family-friendly beach lined with trees, fine white sand, and calm waters close to downtown Virac.",
+    "budget": "₱400 – ₱550",
+    "budgetMin": 400,
+    "budgetMax": 550,
+    "photos": [
+      "data/photos/balite-beach/1659_1520420408_d67d8.jpg",
+      "data/photos/balite-beach/balite.jpg",
+      "data/photos/balite-beach/balite.png"
+    ],
+    "referencePhoto": "data/photos/balite-beach/reference.jpg",
+    "hint": "Take a photo matching the reference near Balite Beach."
+  },
+  {
+    "id": "tuwad-tuwadan-blue-lagoon",
+    "name": "Tuwad-Tuwadan Blue Lagoon",
+    "municipality": "Pandan",
+    "lat": 14.0584,
+    "lng": 124.1266,
+    "category": "Lagoon",
+    "description": "Crystal-clear turquoise saltwater lagoon enclosed by dramatic jagged rock formations right beside Cagnipa Rolling Hills.",
+    "budget": "₱1,100 – ₱1,400",
+    "budgetMin": 1100,
+    "budgetMax": 1400,
+    "photos": [
+      "data/photos/tuwad-tuwadan-blue-lagoon/tuwad-tuwadan_(1).jpg",
+      "data/photos/tuwad-tuwadan-blue-lagoon/tuwad-tuwadan_(2).jpg",
+      "data/photos/tuwad-tuwadan-blue-lagoon/tuwad-tuwadan_(3).jpg",
+      "data/photos/tuwad-tuwadan-blue-lagoon/tuwad-tuwadan_(4).jpg",
+      "data/photos/tuwad-tuwadan-blue-lagoon/tuwad-tuwadan_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/tuwad-tuwadan-blue-lagoon/reference.jpg",
+    "hint": "Take a photo matching the reference near Tuwad-Tuwadan Blue Lagoon."
+  },
+  {
+    "id": "nupa-green-lagoon",
+    "name": "Nupa Green Lagoon",
+    "municipality": "Gigmoto",
+    "lat": 13.7571,
+    "lng": 124.4041,
+    "category": "Lagoon",
+    "description": "Hidden emerald-green tidal pool surrounded by lush forest and rocks in Brgy. Biong, reached via a 20-minute trek.",
+    "budget": "₱800 – ₱1,000",
+    "budgetMin": 800,
+    "budgetMax": 1000,
+    "photos": [
+      "data/photos/nupa-green-lagoon/nupa_(1).jpg",
+      "data/photos/nupa-green-lagoon/nupa_(2).jpg",
+      "data/photos/nupa-green-lagoon/nupa_(3).jpg",
+      "data/photos/nupa-green-lagoon/nupa_(4).jpg",
+      "data/photos/nupa-green-lagoon/nupa_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/nupa-green-lagoon/reference.jpg",
+    "hint": "Take a photo matching the reference near Nupa Green Lagoon."
+  },
+  {
+    "id": "amenia-beach",
+    "name": "Amenia Beach",
+    "municipality": "San Miguel",
+    "lat": 13.5855,
+    "lng": 124.1325,
+    "category": "Beach",
+    "description": "Wide, shallow cream-sand beach in Brgy. Palawig with calm waters, tide pools, and beachfront resort cottages.",
+    "budget": "₱450 – ₱650",
+    "budgetMin": 450,
+    "budgetMax": 650,
+    "photos": [
+      "data/photos/amenia-beach/amenia_(1).png",
+      "data/photos/amenia-beach/amenia_(2).png",
+      "data/photos/amenia-beach/amenia_(3).png",
+      "data/photos/amenia-beach/amenia_(4).png",
+      "data/photos/amenia-beach/amenia_(5).png"
+    ],
+    "referencePhoto": "data/photos/amenia-beach/reference.jpg",
+    "hint": "Take a photo matching the reference near Amenia Beach."
+  },
+  {
+    "id": "maribina-falls",
+    "name": "Maribina Falls",
+    "municipality": "Bato",
+    "lat": 13.6014,
+    "lng": 124.2706,
+    "category": "Waterfall",
+    "description": "Catanduanes’ most accessible and popular waterfall, featuring a multi-tiered cascade into a wide, clear swimming basin.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/maribina-falls/485723520_1219218952903588_3696218445215814814_n.jpg",
+      "data/photos/maribina-falls/maribinafalls11-2-600x600.png",
+      "data/photos/maribina-falls/maribina.jpg",
+      "data/photos/maribina-falls/maribina.png",
+      "data/photos/maribina-falls/maribina.webp"
+    ],
+    "referencePhoto": "data/photos/maribina-falls/reference.jpg",
+    "hint": "Take a photo matching the reference near Maribina Falls."
+  },
+  {
+    "id": "nahulugan-falls",
+    "name": "Nahulugan Falls",
+    "municipality": "Gigmoto",
+    "lat": 13.7884,
+    "lng": 124.3678,
+    "category": "Waterfall",
+    "description": "Majestic three-tiered waterfall tucked inside dense rainforest in Brgy. San Pedro with cold, deep plunge pools.",
+    "budget": "₱850 – ₱1,100",
+    "budgetMin": 850,
+    "budgetMax": 1100,
+    "photos": [
+      "data/photos/nahulugan-falls/nahulugan_(1).jpg",
+      "data/photos/nahulugan-falls/nahulugan_(2).jpg",
+      "data/photos/nahulugan-falls/nahulugan_(3).jpg",
+      "data/photos/nahulugan-falls/nahulugan_(4).jpg",
+      "data/photos/nahulugan-falls/nahulugan_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/nahulugan-falls/reference.jpg",
+    "hint": "Take a photo matching the reference near Nahulugan Falls."
+  },
+  {
+    "id": "hicming-falls",
+    "name": "Hicming Falls",
+    "municipality": "Virac",
+    "lat": 13.6139,
+    "lng": 124.1946,
+    "category": "Waterfall",
+    "description": "Serene two-tiered waterfall surrounded by forest, reachable via a short 10–20 minute trek from the jump-off in Brgy. Hicming.",
+    "budget": "₱450 – ₱650",
+    "budgetMin": 450,
+    "budgetMax": 650,
+    "photos": [
+      "data/photos/hicming-falls/651223974_34312254585085829_5684564930389038871_n.jpg",
+      "data/photos/hicming-falls/top_layers_of_hicming_falls,_catanduanes.jpg",
+      "data/photos/hicming-falls/hicming.jpg",
+      "data/photos/hicming-falls/hicming.webp",
+      "data/photos/hicming-falls/huts_at_hicming_falls_catanduanes.webp"
+    ],
+    "referencePhoto": "data/photos/hicming-falls/reference.jpg",
+    "hint": "Take a photo matching the reference near Hicming Falls."
+  },
+  {
+    "id": "hinik-hinik-falls",
+    "name": "Hinik-Hinik Falls",
+    "municipality": "Pandan",
+    "lat": 14.0415,
+    "lng": 124.178,
+    "category": "Waterfall",
+    "description": "Towering ~85-meter-high waterfall in Brgy. Tokio whose mist feels like light rain (hinik-hinik), reached via river trekking.",
+    "budget": "₱1,200 – ₱1,500",
+    "budgetMin": 1200,
+    "budgetMax": 1500,
+    "photos": [
+      "data/photos/hinik-hinik-falls/hinik-hinik_(1).jpg",
+      "data/photos/hinik-hinik-falls/hinik-hinik_(2).jpg",
+      "data/photos/hinik-hinik-falls/hinik-hinik_(3).jpg"
+    ],
+    "referencePhoto": "data/photos/hinik-hinik-falls/reference.jpg",
+    "hint": "Take a photo matching the reference near Hinik-Hinik Falls."
+  },
+  {
+    "id": "ba-haw-falls",
+    "name": "Ba-haw Falls",
+    "municipality": "Gigmoto",
+    "lat": 13.7537,
+    "lng": 124.3833,
+    "category": "Waterfall",
+    "description": "Series of refreshing shallow cascades and boulder-lined pools along a scenic river gorge in Brgy. Dororian.",
+    "budget": "₱750 – ₱950",
+    "budgetMin": 750,
+    "budgetMax": 950,
+    "photos": [
+      "data/photos/ba-haw-falls/ba-haw.jpg",
+      "data/photos/ba-haw-falls/ba-haw.webp"
+    ],
+    "referencePhoto": "data/photos/ba-haw-falls/reference.webp",
+    "hint": "Take a photo matching the reference near Ba-haw Falls."
+  },
+  {
+    "id": "hinagasan-falls",
+    "name": "Hinagasan Falls",
+    "municipality": "Virac",
+    "lat": 13.5994,
+    "lng": 124.2252,
+    "category": "Waterfall",
+    "description": "Quiet, off-the-beaten-path multi-tiered waterfall in Brgy. Sto. Niño with a cool turquoise catch basin.",
+    "budget": "₱400 – ₱550",
+    "budgetMin": 400,
+    "budgetMax": 550,
+    "photos": [
+      "data/photos/hinagasan-falls/hinagasan_(1).jpg",
+      "data/photos/hinagasan-falls/hinagasan_(2).jpg",
+      "data/photos/hinagasan-falls/hinagasan_(3).jpg"
+    ],
+    "referencePhoto": "data/photos/hinagasan-falls/reference.jpg",
+    "hint": "Take a photo matching the reference near Hinagasan Falls."
+  },
+  {
+    "id": "balongbong-waterfalls",
+    "name": "Balongbong Waterfalls",
+    "municipality": "Bato",
+    "lat": 13.6212,
+    "lng": 124.2947,
+    "category": "Waterfall",
+    "description": "Twin-cascade waterfall just off the main circumferential road in Brgy. Sibacungan.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/balongbong-waterfalls/480468944_1112873627188096_8783944378460540149_n.jpg",
+      "data/photos/balongbong-waterfalls/480512773_1112873960521396_7835425879820695540_n.jpg",
+      "data/photos/balongbong-waterfalls/balongbong.jpg",
+      "data/photos/balongbong-waterfalls/balongbong.png"
+    ],
+    "referencePhoto": "data/photos/balongbong-waterfalls/reference.jpg",
+    "hint": "Take a photo matching the reference near Balongbong Waterfalls."
+  },
+  {
+    "id": "san-miguel-river-park-and-resort",
+    "name": "San Miguel River Park and Resort",
+    "municipality": "San Miguel",
+    "lat": 13.6625,
+    "lng": 124.265,
+    "category": "River Eco-Park",
+    "description": "Freshwater adventure park in Brgy. Kilikilihan offering river tubing, kayaking, paddleboarding, and an infinity pool.",
+    "budget": "₱700 – ₱1,100",
+    "budgetMin": 700,
+    "budgetMax": 1100,
+    "photos": [
+      "data/photos/san-miguel-river-park-and-resort/san_(1).jpg",
+      "data/photos/san-miguel-river-park-and-resort/san_(2).jpg",
+      "data/photos/san-miguel-river-park-and-resort/san_(3).jpg",
+      "data/photos/san-miguel-river-park-and-resort/san_(4).jpg",
+      "data/photos/san-miguel-river-park-and-resort/san_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/san-miguel-river-park-and-resort/reference.jpg",
+    "hint": "Take a photo matching the reference near San Miguel River Park and Resort."
+  },
+  {
+    "id": "tagbac-river-eco-tourism",
+    "name": "Tagbac River Eco Tourism",
+    "municipality": "San Miguel",
+    "lat": 13.7618,
+    "lng": 124.2728,
+    "category": "River Eco-Park",
+    "description": "NCCA-recognized natural heritage river site in Brgy. Progreso featuring crystal-clear freshwater, picnic cottages, and lush scenery.",
+    "budget": "₱550 – ₱750",
+    "budgetMin": 550,
+    "budgetMax": 750,
+    "photos": [
+      "data/photos/tagbac-river-eco-tourism/tagbac_(1).jpg",
+      "data/photos/tagbac-river-eco-tourism/tagbac_(2).jpg",
+      "data/photos/tagbac-river-eco-tourism/tagbac_(3).jpg",
+      "data/photos/tagbac-river-eco-tourism/tagbac_(4).jpg",
+      "data/photos/tagbac-river-eco-tourism/tagbac_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/tagbac-river-eco-tourism/reference.jpg",
+    "hint": "Take a photo matching the reference near Tagbac River Eco Tourism."
+  },
+  {
+    "id": "bato-church",
+    "name": "Bato Church",
+    "municipality": "Bato",
+    "lat": 13.6103,
+    "lng": 124.297,
+    "category": "Church",
+    "description": "Built between 1830 and 1883 out of coral stones on a hill overlooking the Bato River, making it the oldest surviving stone church in Catanduanes.",
+    "budget": "₱350 – ₱500",
+    "budgetMin": 350,
+    "budgetMax": 500,
+    "photos": [
+      "data/photos/bato-church/476157108_1195020068654938_5341484216181522571_n.jpg",
+      "data/photos/bato-church/571297698_832419072669339_3519290220586625373_n.jpg",
+      "data/photos/bato-church/batochurch8-1-600x600.png",
+      "data/photos/bato-church/bato.jpg",
+      "data/photos/bato-church/bato.png"
+    ],
+    "referencePhoto": "data/photos/bato-church/reference.jpg",
+    "hint": "Take a photo matching the reference near Bato Church."
+  },
+  {
+    "id": "immaculate-conception-cathedral",
+    "name": "Immaculate Conception Cathedral",
+    "municipality": "Virac",
+    "lat": 13.5799,
+    "lng": 124.2304,
+    "category": "Church",
+    "description": "Seat of the Diocese of Virac in the capital town proper, known for its stained-glass windows and painted ceiling.",
+    "budget": "₱300 – ₱450",
+    "budgetMin": 300,
+    "budgetMax": 450,
+    "photos": [
+      "data/photos/immaculate-conception-cathedral/486854596_691374113566678_4566392229195736460_n.jpg",
+      "data/photos/immaculate-conception-cathedral/662927564_10233799520713850_1797056964911071390_n.jpg",
+      "data/photos/immaculate-conception-cathedral/viraccathedral5-1-600x600.png",
+      "data/photos/immaculate-conception-cathedral/cathedral.jpg",
+      "data/photos/immaculate-conception-cathedral/cathedral.png"
+    ],
+    "referencePhoto": "data/photos/immaculate-conception-cathedral/reference.png",
+    "hint": "Take a photo matching the reference near Immaculate Conception Cathedral."
+  },
+  {
+    "id": "museo-de-catanduanes",
+    "name": "Museo de Catanduanes",
+    "municipality": "Virac",
+    "lat": 13.5845,
+    "lng": 124.2351,
+    "category": "Museum",
+    "description": "Provincial museum inside the Old Capitol Building in Brgy. Sta. Elena showcasing local artifacts, abaca heritage, and island history.",
+    "budget": "₱330 – ₱480",
+    "budgetMin": 330,
+    "budgetMax": 480,
+    "photos": [
+      "data/photos/museo-de-catanduanes/museo_(1).jpg",
+      "data/photos/museo-de-catanduanes/museo_(2).jpg",
+      "data/photos/museo-de-catanduanes/museo_(3).jpg",
+      "data/photos/museo-de-catanduanes/museo_(4).jpg"
+    ],
+    "referencePhoto": "data/photos/museo-de-catanduanes/reference.jpg",
+    "hint": "Take a photo matching the reference near Museo de Catanduanes."
+  },
+  {
+    "id": "bote-lighthouse",
+    "name": "Bote Lighthouse",
+    "municipality": "Bato",
+    "lat": 13.5595,
+    "lng": 124.3254,
+    "category": "Lighthouse",
+    "description": "Cliffside coastal lighthouse perched high above the sea in Bato, offering dramatic ocean panoramas after a steep uphill trek.",
+    "budget": "₱600 – ₱800",
+    "budgetMin": 600,
+    "budgetMax": 800,
+    "photos": [
+      "data/photos/bote-lighthouse/474444820_1153662469455144_6786912639480034995_n.jpg",
+      "data/photos/bote-lighthouse/484278094_1044821801009388_8565016159069597496_n.jpg",
+      "data/photos/bote-lighthouse/bote.jpg",
+      "data/photos/bote-lighthouse/bote.png"
+    ],
+    "referencePhoto": "data/photos/bote-lighthouse/reference.jpg",
+    "hint": "Take a photo matching the reference near Bote Lighthouse."
+  },
+  {
+    "id": "luyang-cave-park",
+    "name": "Luyang cave park",
+    "municipality": "San Andres",
+    "lat": 13.6015,
+    "lng": 124.1165,
+    "category": "Cave & Historical Park",
+    "description": "Limestone bat cave and memorial park in Brgy. Lictin with a solemn 17th-century history involving local villagers hiding from Moro pirates.",
+    "budget": "₱450 – ₱600",
+    "budgetMin": 450,
+    "budgetMax": 600,
+    "photos": [
+      "data/photos/luyang-cave-park/luyang_(1).jpg",
+      "data/photos/luyang-cave-park/luyang_(2).jpg",
+      "data/photos/luyang-cave-park/luyang_(3).jpg",
+      "data/photos/luyang-cave-park/luyang_(4).jpg",
+      "data/photos/luyang-cave-park/luyang_(5).jpg"
+    ],
+    "referencePhoto": "data/photos/luyang-cave-park/reference.jpg",
+    "hint": "Take a photo matching the reference near Luyang cave park."
+  },
+  {
+    "id": "batalay-mangrove",
+    "name": "Batalay Mangrove",
+    "municipality": "Bato",
+    "lat": 13.5935,
+    "lng": 124.316,
+    "category": "Eco-Park & Boardwalk",
+    "description": "Coastal mangrove conservation area featuring a bamboo boardwalk over lush mangrove forests, near the historic Batalay Shrine.",
+    "budget": "₱400 – ₱550",
+    "budgetMin": 400,
+    "budgetMax": 550,
+    "photos": [
+      "data/photos/batalay-mangrove/batalaymangrovepark11-1-600x600.png",
+      "data/photos/batalay-mangrove/batalaymangrovepark14-1-600x600.png",
+      "data/photos/batalay-mangrove/batalaymangrovepark18-1-600x600.png",
+      "data/photos/batalay-mangrove/batalay.jpg",
+      "data/photos/batalay-mangrove/batalay.png"
+    ],
+    "referencePhoto": "data/photos/batalay-mangrove/reference.png",
+    "hint": "Take a photo matching the reference near Batalay Mangrove."
+  }
+]
