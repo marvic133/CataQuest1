@@ -1,0 +1,19 @@
+/* Design tokens. Core colors come from the splash CSS; the extra shades
+   (leaf, turquoise, pin, cloud, sand) are eyeballed from 31__Treasure_Gold.png
+   and will be sampled exactly when the theme switcher is built. */
+:root {
+  --brown: #3d2411; --cream: #ffe7a6; --gold: #dca63c; --sea: #2a7fd0;
+  --leaf: #3f8a2a; --turquoise: #35c9c4; --pin: #d9383a; --cloud: #dbe9f6; --sand: #d8bf86;
+  --bg: var(--cream); --ink: var(--brown); --accent: var(--gold);
+  --font-title: "Pirata One", Georgia, serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --spring: cubic-bezier(.2, 1.3, .4, 1);
+}
+
+/* Extra variables so every theme can restyle cards, inputs and text on accent colors */
+:root { --card: #fff3c9; --field: #fff8e0; --on-accent: var(--brown); --nav-fg: var(--cream); --err: #a32020; }
+:root[data-theme="jungle"] { --brown: #1f3d1a; --cream: #dff0c8; --gold: #5fae3e; --card: #eef8dc; --field: #f6fceb; }
+:root[data-theme="ocean"] { --brown: #0f2e4d; --cream: #cfe6fa; --gold: #3a9ad9; --card: #e6f2fd; --field: #f3f9ff; }
+:root[data-theme="coral"] { --brown: #4a1d1a; --cream: #ffd9c9; --gold: #f0705a; --card: #ffeadf; --field: #fff5ee; }
+:root[data-theme="night"] { --brown: #0b1016; --cream: #1d2733; --card: #263445; --field: #2f4056; --ink: #f3e7c4; --on-accent: #2a1a08; --nav-fg: #f3e7c4; --err: #ff8a80; }

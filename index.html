@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CataQuest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+
+    <!-- Layer 1 (bottom): island rising from the sea, plays once and holds on the last frame -->
+    <video class="layer island" id="island" src="cataquest_island_rise.mp4"
+           muted playsinline preload="auto" autoplay></video>
+
+    <!-- Layer 2 (middle): clouds, transparent, looping from the very start -->
+    <video class="layer clouds" id="clouds" src="cataquest_clouds_transparent.webm"
+           muted playsinline preload="auto" autoplay loop></video>
+
+    <!-- Layer 3 (top): title + start button, revealed when the island reaches its peak. -->
+    <section class="ui" id="ui" aria-hidden="true">
+      <h1 class="title" id="title">CataQuest</h1>
+      <div class="rule"><span></span><i></i><span></span></div>
+      <button class="start" id="start" type="button" tabindex="-1">Start</button>
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

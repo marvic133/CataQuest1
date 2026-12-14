@@ -1,0 +1,168 @@
+:root {
+  --brown: #3d2411;
+  --cream: #ffe7a6;
+  --gold: #dca63c;
+  --sea: #2a7fd0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--sea);
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+/* The stage keeps the artwork's 780x1688 ratio and scales to fit any screen.
+   All sizes inside use cqw (1cqw = 1% of the stage width) so it scales with it. */
+.stage {
+  position: relative;
+  aspect-ratio: 780 / 1688;
+  height: 100dvh;
+  max-width: 100vw;
+  max-height: calc(100vw * 1688 / 780);
+  container-type: size;
+  overflow: hidden;
+  background: #1e78c8;
+}
+
+/* If the screen is narrower than the ratio, fit by width instead */
+@media (max-aspect-ratio: 780/1688) {
+  .stage { height: auto; width: 100vw; }
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.island { z-index: 1; }
+.clouds { z-index: 2; }
+
+/* ---------- Top layer: text + button ---------- */
+.ui {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  font-family: "Pirata One", "UnifrakturCook", Georgia, serif;
+}
+
+.title {
+  position: absolute;
+  left: 0; right: 0;
+  text-align: center;
+  font-weight: 400;
+  font-size: 21cqw;
+  line-height: 1;
+  letter-spacing: .01em;
+  color: var(--cream);
+  -webkit-text-stroke: 2.4cqw var(--brown);
+  paint-order: stroke fill;
+  text-shadow: 0 1cqw 0 var(--brown);
+  top: 27cqw;
+  opacity: 0;
+  transform: translateY(-6cqw) scale(.85);
+}
+
+.rule {
+  position: absolute;
+  left: 21cqw; right: 21cqw;
+  top: 52.4cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  opacity: 0;
+}
+.rule span {
+  display: block;
+  width: 24cqw;
+  height: 1.2cqw;
+  background: var(--cream);
+  border: .45cqw solid var(--brown);
+  border-radius: 1cqw;
+}
+.rule i {
+  width: 2.6cqw; height: 2.6cqw;
+  background: var(--cream);
+  border: .45cqw solid var(--brown);
+  transform: rotate(45deg) translateY(-1cqw);
+}
+
+.start {
+  position: absolute;
+  left: 50%;
+  top: 118cqw;
+  width: 46cqw;
+  height: 13.4cqw;
+  margin-left: -23cqw;
+  font: inherit;
+  font-size: 9.4cqw;
+  line-height: 1;
+  color: var(--brown);
+  background: var(--gold);
+  border: 1cqw solid var(--brown);
+  border-radius: 2.4cqw;
+  box-shadow: 0 1.6cqw 0 0 var(--brown), 0 2.6cqw 3cqw rgba(0,0,0,.25);
+  cursor: pointer;
+  pointer-events: none;   /* enabled once revealed */
+  opacity: 0;
+  transform: translateY(4cqw) scale(.8);
+  -webkit-tap-highlight-color: transparent;
+}
+.start:active {
+  transform: translateY(1.2cqw) scale(1) !important;
+  box-shadow: 0 .4cqw 0 0 var(--brown);
+}
+
+/* ---------- Text appearance: Impact Slam ----------
+   script.js adds .show to .ui when the island reaches its peak. */
+
+.title { transform: scale(3.4); }
+.rule  { transform: scaleX(1.6); }
+.start { transform: translateY(40cqw) scale(1); }
+
+/* white impact flash */
+.ui::before {
+  content: ""; position: absolute; inset: 0;
+  background: #fff; opacity: 0; pointer-events: none;
+}
+
+.ui.show { pointer-events: auto; }
+.ui.show::before { animation: flash .6s ease-out .3s; }
+.ui.show .title  { animation: slam 1s linear forwards; }
+.ui.show .rule   { animation: ruleIn .5s ease-out .45s forwards; }
+.ui.show .start  {
+  pointer-events: auto;
+  animation: btnIn .7s cubic-bezier(.2,1.3,.4,1) .8s forwards,
+             pulse 2.4s ease-in-out 1.7s infinite;
+}
+
+@keyframes slam {
+  0%   { opacity: 0; transform: scale(3.4); }
+  30%  { opacity: 1; transform: scale(.92); animation-timing-function: ease-out; }
+  40%  { transform: scale(1.04) translate(.9cqw, -.9cqw); }
+  50%  { transform: scale(1) translate(-.9cqw, .7cqw); }
+  60%  { transform: scale(1) translate(.6cqw, .4cqw); }
+  70%  { transform: scale(1) translate(-.4cqw, -.3cqw); }
+  100% { opacity: 1; transform: scale(1) translate(0, 0); }
+}
+@keyframes ruleIn { to { opacity: 1; transform: scaleX(1); } }
+@keyframes btnIn  { to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes flash  { 0% { opacity: .85; } 100% { opacity: 0; } }
+@keyframes pulse  {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(0) scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui .title, .ui .rule, .ui .start, .ui::before { animation-duration: .01s !important; animation-delay: 0s !important; }
+}
